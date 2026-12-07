@@ -2,9 +2,12 @@
 
 ## Data Summary
 
-This project uses historical flight departure data for United Airlines, American Airlines, and Delta Air Lines at Washington Dulles International Airport (IAD). The data covers 2024 and 2025 and is organized into six CSV files: one for each airline in each year.
+This project uses historical departure data for United Airlines, American Airlines, and Delta Air Lines at Washington Dulles International Airport (IAD), covering January 1, 2024 through December 31, 2025.
 
-The main outcome for the analysis is the daily percentage of flights delayed by 15 minutes or more. We will calculate this measure from the flight-level departure delay data and use it to explore delay patterns and forecast daily delay rates.
+The analysis examines two daily outcomes:
+
+- **Daily delay rate:** the percentage of flights with a departure delay of at least 15 minutes.
+- **Average daily departure delay:** the mean flight-level departure delay, in minutes. This value can be negative when flights depart early.
 
 ## Provenance
 
@@ -12,7 +15,7 @@ The flight data comes from the [Bureau of Transportation Statistics (BTS) Detail
 
 The original data is organized by year and airline, with flights listed chronologically. It includes flight-identification fields, such as carrier code, flight number, and tail number, as well as departure information, flight times, delay durations, and reported delay causes. The six CSV files are stored in this project’s GitHub repository.
 
-During preparation, we will skip the seven-row report header in each CSV, standardize column names, and check the date range, airline, row count, missing values, and duplicate flights. We will document rows excluded for missing or unusable dates or departure-delay values.
+During preparation, the notebooks skip the seven-row report header in each CSV, standardize column names, and check the date range, airline, row count, missing values, and duplicate flights. It documents rows excluded for missing or unusable dates or departure-delay values.
 
 ## License and Attribution
 
@@ -51,9 +54,9 @@ The dataset contains flight information, including flight numbers and tail numbe
 
 ## Data Preparation and Analysis
 
-We will combine the six airline-year datasets after standardizing their column names and checking for missing values and duplicate flights. A flight will count as delayed when its departure delay is 15 minutes or more.
+The six airline-year datasets will be combined after standardizing their column names and checking for missing values and duplicate flights. A flight will count as delayed when its departure delay is 15 minutes or more.
 
-For each date, we will calculate the delay rate as:
+For each date, the delay rate is calculated as:
 
 `daily delayed flight count / daily flight count`
 
