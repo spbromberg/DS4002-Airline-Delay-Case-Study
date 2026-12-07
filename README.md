@@ -6,7 +6,7 @@ This repository contains a DS 4002 case study based on Project 2 by Angelika Bal
 
 How well can historical departure data help forecast daily flight delays at Washington Dulles International Airport (IAD)?
 
-The case study focuses on United, American, and Delta flights. Its primary outcome is the daily percentage of flights delayed by 15 minutes or more. Students explore the data, build forecasts, compare them with later observations, and explain what the results can tell a traveler.
+The case study focuses on United, American, and Delta flights. Its primary outcomes are the daily percentage of flights delayed by 15 minutes and average departure delay in minutes. Students explore the data, build forecasts, compare them with later observations, and explain what the results can tell a traveler.
 
 ## Data
 
@@ -21,12 +21,22 @@ A flight counts as delayed when its departure delay is 15 minutes or more. The d
 
 ## Repository Contents
 
-- `Hook.pdf` introduces the scenario and student mission.
-- `Rubric.pdf` describes the student’s task and evaluation criteria.
-- `Data/` contains the raw and combined datasets, a data README, and explanatory plots.
-- `Scripts/01_Airline_Project_EDA&Cleaning.ipynb` explores and prepares the data.
-- `Scripts/02_Airline_Project_Analysis_revised.ipynb` analyzes the daily delay series and forecasts.
-- `Supplemental Materials/References.md` lists the data and forecasting resources.
+```text
+Data/
+  Raw Data/
+  Combined Data/
+  README.md
+  explanatory_plots.jpeg
+Scripts/
+  01_Airline_Project_EDA&Cleaning.ipynb
+  02_Airline_Project_Analysis_revised.ipynb
+Supplemental Materials/
+  References.md
+Hook.pdf
+Rubric.pdf
+LICENSE
+README.md
+```
 
 ## Analysis Workflow
 
